@@ -1,2 +1,2 @@
-# Web-Scrapping-uisng-python
+# Web-Scrapping-using-python 
 scrapping pg hostels data  in Hyderabad
